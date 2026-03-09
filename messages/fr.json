@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "vpp": "Centrale Électrique Virtuelle",
+    "producers": "Producteurs d'Énergie",
+    "markets": "Marchés de l'Énergie",
+    "technology": "Technologie",
+    "insights": "Perspectives",
+    "pricing": "Tarification",
+    "contact": "Contact",
+    "login": "Connexion",
+    "signup": "S'inscrire",
+    "adminLogin": "Connexion Admin"
+  },
+  "hero": {
+    "title": "Centrale Électrique Virtuelle pour les Marchés d'Énergie Renouvelable",
+    "subtitle": "Connectez des ressources énergétiques distribuées et participez aux marchés électriques mondiaux grâce à une plateforme intelligente de centrale électrique virtuelle.",
+    "cta1": "Rejoindre le Réseau Énergétique",
+    "cta2": "Explorer les Marchés de l'Énergie"
+  },
+  "footer": {
+    "rights": "Tous droits réservés."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "nav": {
+    "home": "Home",
+    "vpp": "Virtual Power Plant",
+    "producers": "Energy Producers",
+    "markets": "Energy Markets",
+    "technology": "Technology",
+    "insights": "Insights",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "login": "Login",
+    "signup": "Sign Up",
+    "adminLogin": "Admin Login"
+  },
+  "hero": {
+    "title": "Virtual Power Plant for Renewable Energy Markets",
+    "subtitle": "Connect distributed energy resources and participate in global electricity markets through an intelligent virtual power plant platform.",
+    "cta1": "Join Energy Network",
+    "cta2": "Explore Energy Markets"
+  },
+  "vpp": {
+    "title": "Virtual Power Plant Network",
+    "subtitle": "Aggregate and optimize distributed energy resources",
+    "feature1Title": "Distributed Energy Resources",
+    "feature1Desc": "Connect solar, wind, and battery systems.",
+    "feature2Title": "Grid Balancing",
+    "feature2Desc": "Support grid stability with aggregated energy assets.",
+    "feature3Title": "Energy Market Trading",
+    "feature3Desc": "Participate in electricity spot and balancing markets.",
+    "feature4Title": "Renewable Portfolio Management",
+    "feature4Desc": "Monitor and manage renewable assets."
+  },
+  "producers": {
+    "title": "Energy Producers",
+    "subtitle": "Join the renewable energy revolution",
+    "solarTitle": "Solar Farm Operators",
+    "windTitle": "Wind Power Operators",
+    "batteryTitle": "Battery Storage Providers",
+    "biogasTitle": "Biogas and Hydro Producers"
+  },
+  "markets": {
+    "title": "Energy Markets",
+    "subtitle": "Access global electricity markets",
+    "spotTitle": "Electricity Spot Markets",
+    "balancingTitle": "Balancing Energy Markets",
+    "gridTitle": "Grid Services Markets",
+    "analyticsTitle": "Energy Trading Analytics"
+  },
+  "technology": {
+    "title": "Technology Platform",
+    "subtitle": "Advanced energy management solutions",
+    "aggregationTitle": "Energy Asset Aggregation",
+    "monitoringTitle": "Real-time Grid Monitoring",
+    "aiTitle": "AI-driven Energy Optimization",
+    "tradingTitle": "Automated Trading Strategies"
+  },
+  "pricing": {
+    "title": "Pricing Plans",
+    "subtitle": "Choose the perfect plan for your energy needs",
+    "starter": "Starter Plan",
+    "professional": "Professional Plan",
+    "enterprise": "Enterprise Plan",
+    "monthly": "/ month",
+    "subscribe": "Subscribe Now",
+    "feature1": "Basic renewable energy platform access",
+    "feature2": "Limited analytics",
+    "feature3": "Advanced energy analytics",
+    "feature4": "Energy trading tools",
+    "feature5": "Full virtual power plant features",
+    "feature6": "Energy market automation tools",
+    "feature7": "Priority support"
+  },
+  "footer": {
+    "about": "About VPPRE",
+    "description": "Leading virtual power plant platform connecting renewable energy resources to global electricity markets.",
+    "company": "Company",
+    "aboutUs": "About Us",
+    "careers": "Careers",
+    "press": "Press",
+    "platform": "Platform",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved."
+  },
+  "auth": {
+    "loginTitle": "Login to Your Account",
+    "signupTitle": "Create Your Account",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "loginButton": "Login",
+    "signupButton": "Sign Up",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "forgotPassword": "Forgot password?"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "overview": "Account Overview",
+    "assets": "Energy Assets",
+    "subscription": "Subscription Status",
+    "billing": "Billing History",
+    "settings": "Account Settings",
+    "logout": "Logout"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "users": "Manage Users",
+    "subscriptions": "Subscriptions",
+    "analytics": "Platform Analytics",
+    "logs": "Activity Logs"
+  }
+}

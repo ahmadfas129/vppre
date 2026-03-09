@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "vpp": "Planta de Energía Virtual",
+    "producers": "Productores de Energía",
+    "markets": "Mercados de Energía",
+    "technology": "Tecnología",
+    "insights": "Perspectivas",
+    "pricing": "Precios",
+    "contact": "Contacto",
+    "login": "Iniciar Sesión",
+    "signup": "Registrarse",
+    "adminLogin": "Acceso de Administrador"
+  },
+  "hero": {
+    "title": "Planta de Energía Virtual para Mercados de Energía Renovable",
+    "subtitle": "Conecte recursos energéticos distribuidos y participe en mercados eléctricos globales a través de una plataforma inteligente de planta de energía virtual.",
+    "cta1": "Únete a la Red de Energía",
+    "cta2": "Explorar Mercados de Energía"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados."
+  }
+}

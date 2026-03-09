@@ -1,36 +1,130 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VPPRE - Virtual Power Plant Platform
+
+A comprehensive virtual power plant and renewable energy trading platform built with Next.js 14, TypeScript, Prisma, and Stripe.
+
+## Features
+
+- 🌱 **Virtual Power Plant Management** - Aggregate and optimize distributed energy resources
+- ⚡ **Energy Market Trading** - Access spot markets, balancing markets, and grid services
+- 🔐 **Secure Authentication** - NextAuth with bcrypt password hashing
+- 👥 **User Roles** - User and Admin dashboards with role-based access control
+- 💳 **Stripe Subscriptions** - Three-tier pricing with integrated payment system
+- 🌍 **20 Languages** - Multi-language support with next-intl
+- 📊 **Analytics Dashboard** - Real-time monitoring and performance metrics
+- 🎨 **Modern UI** - Responsive design with Tailwind CSS
+
+## Tech Stack
+
+- **Frontend**: Next.js 14 (App Router), React, TypeScript, TailwindCSS
+- **Backend**: Next.js API Routes, Server Actions
+- **Database**: SQLite with Prisma ORM
+- **Authentication**: NextAuth with JWT
+- **Payments**: Stripe
+- **Internationalization**: next-intl (20 languages)
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 20.x or higher
+- npm 11.x or higher
+
+### Installation
+
+1. Install dependencies
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. The database is already set up with migrations and seeded with:
+   - Admin account: `admin@vppre.com` / `@Abc123456`
+   - Sample user: `user@example.com` / `password123`
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Start the development server
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-## Learn More
+## Default Credentials
 
-To learn more about Next.js, take a look at the following resources:
+### Admin Account
+- Email: `admin@vppre.com`
+- Password: `@Abc123456`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Sample User Account
+- Email: `user@example.com`
+- Password: `password123`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Available Pages
 
-## Deploy on Vercel
+- `/` - Home page with hero section
+- `/vpp` - Virtual Power Plant information
+- `/producers` - Energy Producers
+- `/markets` - Energy Markets
+- `/technology` - Technology Platform
+- `/insights` - Insights & Research
+- `/pricing` - Pricing Plans with Stripe integration
+- `/contact` - Contact form
+- `/about` - About page
+- `/login` - User login
+- `/signup` - User registration
+- `/dashboard` - User dashboard (protected)
+- `/admin/login` - Admin login
+- `/admin/dashboard` - Admin dashboard (protected)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Pricing Plans
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Starter Plan** - $19/month
+   - Basic renewable energy platform access
+   - Limited analytics
+
+2. **Professional Plan** - $49/month
+   - Advanced energy analytics
+   - Energy trading tools
+
+3. **Enterprise Plan** - $99/month
+   - Full virtual power plant features
+   - Energy market automation tools
+   - Priority support
+
+## Supported Languages
+
+English, Spanish, French, German, Italian, Portuguese, Dutch, Russian, Chinese, Japanese, Korean, Arabic, Hindi, Urdu, Turkish, Indonesian, Thai, Vietnamese, Polish, Swedish
+
+## Environment Variables
+
+The `.env` file is configured with:
+- Database URL (SQLite)
+- NextAuth configuration
+- Stripe test API keys
+
+## Security Features
+
+- ✅ bcrypt password hashing
+- ✅ JWT authentication
+- ✅ Role-based access control
+- ✅ Protected API routes
+- ✅ Stripe webhook validation
+
+## Database Schema
+
+### Users
+- Stores user accounts with role-based access
+
+### Subscriptions
+- Manages Stripe subscriptions and plans
+
+### Payments
+- Tracks payment history
+
+### EnergyAssets
+- User's registered energy resources
+
+### AdminLogs
+- Activity logs for admin actions
+
+---
+
+Built with ❤️ for a sustainable energy future
